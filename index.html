@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Zulyadaini – Front-end Developer</title>
+  <meta name="description" content="Portfolio of Zulyadaini, a front-end developer based in the Netherlands.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Apply the saved theme before first paint to avoid a flash -->
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#home">Mohammed Zulyadaini</a>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="#home">Home</a>
+      <a class="nav__link" href="#about">About</a>
+      <a class="nav__link" href="#work">Work</a>
+    </nav>
+
+    <div class="header-tools">
+      <a class="icon-link" href="https://github.com/zulyadaini60-hub" aria-label="GitHub" target="_blank">
+        <svg viewBox="0 0 16 16" width="24" height="24" fill="currentColor" aria-hidden="true">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+      </a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme">
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="hero__hello">Hello, I’m Zulyadaini,</p>
+        <h1 class="hero__title" id="hero-title">Aspiring Front-end Developer</h1>
+        <p class="hero__location">student based in Nigeria.</p>
+        <a class="btn" href="assets/resume.pdf" download><span class="btn__label">See my work.</span></a>
+      </div>
+
+      <div class="portrait">
+        <div class="portrait__outline" aria-hidden="true"></div>
+        <figure class="media portrait__photo" data-label="portrait.jpg">
+          <img src="img/WhatsApp Image 2026-12-11 at 9.15.41 PM.jpeg" alt="Portrait of Zulyadaini " width="493" height="493">
+        </figure>
+
+        <svg class="portrait__sparkles" viewBox="0 0 50 56" width="50" height="56" fill="currentColor" aria-hidden="true">
+          <rect x="9" y="16" width="6" height="24" rx="3"/><rect x="0" y="25" width="24" height="6" rx="3"/>
+          <rect x="35" y="32" width="6" height="24" rx="3"/><rect x="26" y="41" width="24" height="6" rx="3"/>
+          <rect x="35" y="0" width="6" height="24" rx="3"/><rect x="26" y="9" width="24" height="6" rx="3"/>
+        </svg>
+
+        <div class="portrait__hatch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">about.</h2>
+      <p class="lead">I'm a secondary school student who loves making apps and websites easy and fun to use. I'm teaching myself design with Figma, and I learn by redesigning things I use every day. I'm curious, I love feedback, and I'm getting better with every project.</p>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <h3 class="timeline__date">2024</h3>
+          <p class="lead">Discovered design when I [saw an app I wanted to improve / tried Figma for the first time]. Started learning the basics of layout, color and typography.</p>
+        </li>
+           <li class="timeline__item">
+          <h3 class="timeline__date">2025</h3>
+          <p class="lead">Learned Figma through [YouTube tutorials / school / online courses]. Designed my first screens and practised making things clear and easy to read.</p>
+        </li>
+        <li class="timeline__item">
+          <h3 class="timeline__date">2026 - Present</h3>
+          <p class="lead">Building this portfolio and working on concept projects. Learning HTML and CSS so I can turn my own designs into real websites.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">work.</h2>
+      <p class="lead">These are practice projects  I’ve built while learning. Each one is live, with the code on GitHub.</p>
+
+      <div class="cases">
+        <article class="case">
+          <a class="case__imagelink" href="https://zulyadaini60-hub.github.io/Astronaut-Animation4/" aria-label="Open the Astronaut Animation live demo" target="_blank">
+            <figure class="media case__image" data-label="astronaut-animation.jpg">
+              <img src="img/Screenshot 2026-12-11 225818.png" alt="Screenshot of the Astronaut Animation page" width="560" height="400" loading="lazy">
+            </figure>
+          </a>
+          <p class="case__date">Live on GitHub Pages</p>
+          <h3 class="case__title">Astronaut Animation</h3>
+          <p class="case__text">An animated astronaut page I made as a front-end practice project. It’s live, so you can open it and watch it move.</p>
+          <p class="case__links">
+            <em><a href="https://zulyadaini60-hub.github.io/Astronaut-Animation4/" target="_blank">Live demo</a></em> <br>
+            <em><a href="https://github.com/zulyadaini60-hub/Astronaut-Animation4" target="_blank">Code</a></em>
+          </p>
+        </article>
+
+        <article class="case">
+          <a class="case__imagelink" href="https://mohammedzulyadaini963-cyber.github.io/reptile-animation/" aria-label="Open the Reptile Interactive Cursor live demo">
+            <figure class="media case__image" data-label="reptile-animation.jpg">
+              <img src="img/Capture.GIF" alt="Screenshot of the Reptile Interactive Cursor page" width="560" height="400" loading="lazy">
+            </figure>
+          </a>
+          <p class="case__date">Live on GitHub Pages</p>
+          <h3 class="case__title">Reptile Interactive Cursor</h3>
+          <p class="case__text">An interactive animation that reacts to the cursor, made as a front-end practice project. Open it and move your mouse to try it.</p>
+          <p class="case__links">
+            <a href="https://mohammedzulyadaini963-cyber.github.io/reptile-animation/">Live demo</a>
+            <a href="https://github.com/mohammedzulyadaini963-cyber/reptile-animation">Code</a>
+          </p>
+        </article>
+
+        <article class="case">
+          <figure class="media case__image is-missing" data-label="Coming soon"></figure>
+          <p class="case__date">In progress</p>
+          <h3 class="case__title">Next project</h3>
+          <p class="case__text">I’m working on my next project. Check back soon, or follow my progress on GitHub.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+     <section class="section section--last" id="contact" aria-labelledby="contact-title">
+      <h2 class="section-title" id="contact-title">contact.</h2>
+
+      <div class="contact">
+        <figure class="media contact__image" data-label="contact.jpg">
+          <img src="img/contact.jpg" alt="A laptop on a desk" width="440" height="314" loading="lazy">
+        </figure>
+
+        <div class="contact__body">
+          <p class="lead">I’m always happy to talk about web development, get feedback on my code, or hear about beginner projects. The best way to reach me is through GitHub.</p>
+          <ul class="contact__links">
+            <li><a href="https://github.com/zulyadaini60-hub">github.com/zulyadaini60-hub</a></li>
+            <li><a href="https://zulyadaini60-hub.github.io/Astronaut-Animation4/">Astronaut Animation (live)</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

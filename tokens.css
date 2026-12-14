@@ -1,0 +1,42 @@
+/* Design tokens – colors come straight from the Figma file */
+:root {
+  /* type */
+  --font: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-display: clamp(3.5rem, 8.2vw, 6.25rem);  /* 100px: hero title + section headings */
+  --fs-lg: clamp(1.0625rem, 1.7vw, 1.5rem);      /* 24px: body, timeline, contact */
+  --fs-md: clamp(1rem, 1.25vw, 1.125rem);        /* 18px: case-study text */
+  --fs-nav: 1.125rem;                            /* 18px */
+  --fs-hello: clamp(1.125rem, 2vw, 1.75rem);     /* 28px */
+  --fs-caption: 0.9375rem;                       /* 15px */
+
+  /* layout */
+  --page-max: 1440px;
+  --page-pad: clamp(1.25rem, 6.74vw, 6.0625rem); /* 97px at 1440 */
+  --section-gap: clamp(5.5rem, 12.5vw, 11.25rem);
+  --radius: 6px;
+
+  /* brand constants (same in both themes) */
+  --accent: #f5ee84;       /* yellow */
+  --accent-dark: #474306;  /* dark brown */
+}
+
+/* Dark theme (default) */
+:root,
+:root[data-theme="dark"] {
+  --bg: #0a0b1f;
+  --text: #e6e7ff;
+  --faded: #1b1d4f;        /* big "about." / "work." / "contact." titles */
+  --deco: #f5ee84;         /* sparkles, hatch lines, outlines, timeline dots */
+  --btn-outline: #f5ee84;
+  color-scheme: dark;
+}
+
+/* Light theme (the original Figma look) */
+:root[data-theme="light"] {
+  --bg: #fbf8cc;
+  --text: #03045e;
+  --faded: #f7f197;
+  --deco: #474306;
+  --btn-outline: #474306;
+  color-scheme: light;
+}
